@@ -100,4 +100,4 @@ This backend ensures security and data integrity through Supabase Row Level Secu
 
 - Current State: The app uses SQL ILIKE pattern matching. This relies on exact keyword matches (e.g., "RAG" matches "RAG").
 
-- Improvement: By generating embeddings for resource descriptions and user queries using an AI model, the system could perform Semantic Search. This would allow Jiji to understand that a user asking about "learning from external data" is actually looking for "RAG", even if they don't use the exact keyword
+- Improvement: By generating embeddings for resource descriptions and user queries using an AI model, the system could perform Semantic Search. This would allow Jiji to understand that a user asking about "learning from external data" is actually looking for "RAG", even if they don't use the exact keyword.
